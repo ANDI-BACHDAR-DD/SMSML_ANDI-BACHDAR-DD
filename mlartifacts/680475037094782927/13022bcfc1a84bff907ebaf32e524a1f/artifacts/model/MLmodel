@@ -1,0 +1,39 @@
+artifact_path: model
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.15
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.9.0
+mlflow_version: 2.19.0
+model_size_bytes: 1176
+model_uuid: 89952185e1d74d528be4b25b26a03003
+run_id: 13022bcfc1a84bff907ebaf32e524a1f
+signature:
+  inputs: '[{"type": "double", "name": "age", "required": true}, {"type": "long",
+    "name": "sex", "required": true}, {"type": "double", "name": "trestbps", "required":
+    true}, {"type": "double", "name": "chol", "required": true}, {"type": "long",
+    "name": "fbs", "required": true}, {"type": "double", "name": "thalach", "required":
+    true}, {"type": "long", "name": "exang", "required": true}, {"type": "double",
+    "name": "oldpeak", "required": true}, {"type": "double", "name": "ca", "required":
+    true}, {"type": "long", "name": "cp_0", "required": true}, {"type": "long", "name":
+    "cp_1", "required": true}, {"type": "long", "name": "cp_2", "required": true},
+    {"type": "long", "name": "cp_3", "required": true}, {"type": "long", "name": "restecg_0",
+    "required": true}, {"type": "long", "name": "restecg_1", "required": true}, {"type":
+    "long", "name": "restecg_2", "required": true}, {"type": "long", "name": "slope_0",
+    "required": true}, {"type": "long", "name": "slope_1", "required": true}, {"type":
+    "long", "name": "slope_2", "required": true}, {"type": "long", "name": "thal_0",
+    "required": true}, {"type": "long", "name": "thal_1", "required": true}, {"type":
+    "long", "name": "thal_2", "required": true}, {"type": "long", "name": "thal_3",
+    "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+utc_time_created: '2026-06-04 07:34:51.372851'

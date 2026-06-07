@@ -1,0 +1,5 @@
+Tautan Repository GitHub Kriteria 3:
+https://github.com/ANDI-BACHDAR-DD/Workflow-CI
+
+Docker Hub Image:
+https://hub.docker.com/r/andibachdardd/heart-disease-model

@@ -1,0 +1,15 @@
+Tautan Repository GitHub Kriteria 1:
+https://github.com/ANDI-BACHDAR-DD/Eksperimen_SML_ANDI-BACHDAR-DD
+
+Struktur Repository:
+Eksperimen_SML_ANDI-BACHDAR-DD/
+├── .github/workflows/preprocessing.yml
+├── heart_disease_raw/heart_disease.csv
+├── preprocessing/
+    ├── Eksperimen_ANDI-BACHDAR-DD.ipynb
+    ├── automate_ANDI-BACHDAR-DD.py
+    └── heart_disease_preprocessing/ (hasil dari workflow)
+
+Catatan:
+- Repository diatur dengan visibilitas Public
+- GitHub Actions sudah berjalan minimal 1x tanpa error
